@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Regresión del hook guard-git-push.sh (v2): casos antiguos (probar-hook.sh) + intentos de salto.
 # Solo simula entradas del hook por stdin: nunca ejecuta los comandos que se analizan.
-# Uso: bash probar-hook-v2.sh [ruta-al-hook]
+# Uso: bash probar-guard-git-push.sh [ruta-al-hook]
 AQUI="$(cd "$(dirname "$0")" && pwd)"
 H="${1:-$AQUI/../.claude/hooks/guard-git-push.sh}"
 # Temporales propios (0700) que se borran siempre al salir; nada en rutas fijas de /tmp.
